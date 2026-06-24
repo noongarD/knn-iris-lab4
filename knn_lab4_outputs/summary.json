@@ -1,0 +1,33 @@
+{
+  "data_shape": [
+    150,
+    4
+  ],
+  "number_of_classes": 3,
+  "class_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "train_size": 105,
+  "test_size": 45,
+  "best_n": 5,
+  "best_accuracy": 0.9777777777777777,
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      1,
+      14
+    ]
+  ]
+}
